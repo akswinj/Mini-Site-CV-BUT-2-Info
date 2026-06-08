@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Contact</h1>
+    </header>
+    <main>
+      <nav>
+        <a href="index.html">Accueil</a> |
+        <a href="cv.html">CV</a> |
+        <a href="contact.html">Contact</a>
+      </nav>
+      <section>
+        <h2>Formulaire de contact</h2>
+        <form id="contactForm" novalidate>
+          <div class="field">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit">Envoyer</button>
+        </form>
+        <div class="coordonnees">
+          <h3>Coordonnées</h3>
+          <h4>Akswin JEYAKUMAR</h4>
+          <p>Téléphone : 0766618506</p>
+          <p>Adresse mail : aj.akswin@gmail.com</p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>© <span id="annee"></span> Akswin JEYAKUMAR — BUT Info</p>
+      <p>2025 Akswin JEYAKUMAR — BUT Informatique</p>
+    </footer>
+  </body>
+</html>

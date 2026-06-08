@@ -1,0 +1,236 @@
+html
+{
+    box-sizing: border-box;
+}
+
+*, *::before, *::after
+{
+    box-sizing: inherit;
+}
+
+body
+{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    color: #222;
+    background: #f7f7f7;
+}
+
+header
+{
+    background: #293358;
+    color: #ffffff;
+    font-family: "Poppins", "Segoe UI", "Roboto", sans-serif;
+    text-align: center;
+    border-bottom: 2px solid #cdddf6;
+}
+
+main
+{
+    text-align: center;
+    flex: 1;
+}
+
+img
+{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 768px)
+{
+    nav ul
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .lang-icon
+    {
+        height: 50px; 
+    }
+}
+
+a
+{
+    color: #293358;
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+header, nav, main, footer
+{
+    padding: 1rem;
+}
+
+nav
+{
+    background: #293358;
+    border-radius: 10px;
+}
+
+nav ul
+{
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 0;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+nav a
+{
+    background: #293358;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.3rem 0.5rem;
+    border-radius: 0.4rem;
+}
+
+nav a:hover
+{
+    background: #dde9ff;
+    color: #293358;
+}
+
+nav a:focus-visible
+{
+    outline: 3px solid #ff9900;
+    outline-offset: 2px;
+}
+
+section
+{
+    text-align: center;
+    color: #293358;
+}
+
+ul
+{
+    margin: 0.75rem 0;
+    list-style-type: none;
+    padding: 0;
+}
+
+.logos li
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 1rem;
+}
+
+.lang-icon
+{
+    width: auto;
+    height: 80px;
+}
+
+footer
+{
+    background: #293358;
+    color: #ffffff;
+    border-top: 2px solid #cdddf6;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+h1
+{
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+h2, h3
+{
+    color: #293358;
+    margin: 0;
+}
+
+h2
+{
+    font-size: 1.5rem;
+    margin: 2rem 0 0.5rem;
+}
+
+h3
+{
+    font-size: 1.25rem;
+    margin: 1.5rem 0 0.5rem;
+}
+
+p
+{
+    margin: 0.75rem 0;
+}
+
+form
+{
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.field
+{
+    margin: 1rem 0;
+}
+
+label
+{
+    display: inline-block;
+    margin-bottom: 0.35rem;
+    font-weight: bold;
+    color: #293358;
+}
+
+input, textarea, select
+{
+    width: 100%;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #c8d3e6;
+    border-radius: 0.4rem;
+    background: #fff;
+    font: inherit;
+}
+
+input:focus-visible, textarea:focus-visible, select:focus-visible
+{
+    outline: 3px solid #ff9900;
+    outline-offset: 2px;
+    border-color: #7aa7f6;
+}
+
+#contactForm
+{
+    text-align: left;
+}
+
+.coordonnees
+{
+    background: #ffffff;
+    color: #293358;
+    font-size: 0.9rem;
+    padding: 1rem;
+    max-width: 100%;
+    text-align: left;
+    margin: 3rem auto;
+}
+
+button, input[type="submit"]
+{
+    background: #293358;
+    color: #fff;
+    border: 0;
+    padding: 0.6rem 1rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
